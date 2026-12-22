@@ -1,0 +1,13 @@
+train: C:\Projects\HCLTech\YOLO\ROBOFLOW\train\images
+val: C:\Projects\HCLTech\YOLO\ROBOFLOW\valid\images
+test: C:\Projects\HCLTech\YOLO\ROBOFLOW\test\images
+
+nc: 8
+names: ['speed_40', 'speed_50', 'speed_60', 'speed_80', 'z100', 'z30', 'z50', 'z70']
+
+roboflow:
+  workspace: live-in-lab-tbz31
+  project: practising-yolo-seped-sign-detec
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/live-in-lab-tbz31/practising-yolo-seped-sign-detec/dataset/2
