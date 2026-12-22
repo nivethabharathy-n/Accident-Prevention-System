@@ -168,9 +168,3 @@ Driver Assistance Systems (ADAS)
 
 Road Safety AI Applications
 
-👨‍💻 Author
-
-Ashwin
-M.Tech CSE | Computer Vision & AI Enthusiast
-
-GitHub: https://github.com/Ashgibbs
